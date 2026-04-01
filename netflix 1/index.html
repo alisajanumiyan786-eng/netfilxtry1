@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage">
+    <div class="login-box">
+        <h2>NETFLIX</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Sign In</button>
+    </div>
+</div>
+
+<!-- HOME PAGE -->
+<div id="homePage">
+    <div class="navbar">
+        <div class="logo">NETFLIX</div>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="banner">
+        <h1>Welcome 🎬</h1>
+    </div>
+
+    <div class="row">
+        <h2>Trending Now</h2>
+        <div class="movies">
+            <img src="https://via.placeholder.com/200x120">
+            <img src="https://via.placeholder.com/200x120">
+            <img src="https://via.placeholder.com/200x120">
+            <img src="https://via.placeholder.com/200x120">
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
